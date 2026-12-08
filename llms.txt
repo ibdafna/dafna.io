@@ -1,0 +1,38 @@
+# Itay Dafna
+
+> Software engineer. Itay Dafna helps engineering teams ship more with AI agents.
+
+Twenty years of building software at scale: a decade at Bloomberg, then Netflix, first on the data platform and now on the agentic engineering platform. On his own time he runs a team of agents that builds and operates his products.
+
+Through DFX Digital Ventures he consults for engineering teams of any size, from one developer to an organisation of thousands, on workflows, models, cost and security. Clients include Plotly and Gifted.
+
+## Consulting
+
+- [DFX Digital Ventures](https://dfxdigital.ventures): Itay's consulting studio.
+- [Book a call](https://dfxdigital.ventures/book)
+- [Ways to work together](https://dfxdigital.ventures/consulting)
+
+## Building
+
+- [Harmux](https://harmux.com): Claude Code and Codex, working as an engineering team.
+- [Alpha Zero](https://alpha0.ai): the research desk for wealth managers.
+- [Puploc](https://puploc.com): a GPS dog harness with satellite connectivity.
+- [Nova AI](https://novaai.fyi): a personal assistant that lives in WhatsApp.
+
+## Writing
+
+- [{{ Polyglot }}](https://polyglot.codes): writing about software engineering, AI and open source.
+- [Can't OpenClaw Build That?](https://polyglot.codes/posts/cant-openclaw-build-that/) (February 2026)
+- [Open source software is broken, and it's not getting better](https://polyglot.codes/posts/oss-and-i-its-complicated) (September 2024)
+- [We need to talk about what it means to be a Software Engineer](https://polyglot.codes/posts/we-need-to-talk-about-what-it-means-to-be-a-software-engineer/) (January 2024)
+
+## Open source
+
+Jupyter Software Steering Council member and Jupyter Distinguished Contributor. Author of [ipydatagrid](https://github.com/jupyter-widgets/ipydatagrid) and former maintainer of [ipywidgets](https://github.com/jupyter-widgets/ipywidgets).
+
+## Elsewhere
+
+- [LinkedIn](https://www.linkedin.com/in/itaydafna/)
+- [GitHub](https://github.com/ibdafna)
+- [Bluesky](https://bsky.app/profile/dafna.io)
+- [X](https://twitter.com/Itayd)
